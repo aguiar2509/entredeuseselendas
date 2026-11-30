@@ -1,0 +1,529 @@
+
+/* =========================================
+   ENTRE DEUSES E LENDAS
+   CSS COMPLETO
+   ========================================= */
+
+
+/* 1. CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #f4f6fa;
+    color: #172b4d;
+    overflow-x: hidden;
+}
+
+section {
+    scroll-margin-top: 75px;
+}
+
+
+/* 2. NAVBAR */
+
+.navbar {
+    background-color: #101d36;
+    padding: 15px 0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+    color: #d8e9ff !important;
+    font-size: 21px;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    margin-left: 12px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #a9d0ff !important;
+}
+
+
+/* 3. CARROSSEL */
+
+.carousel-item img {
+    width: 100%;
+    height: 620px;
+    object-fit: cover;
+    filter: brightness(55%);
+}
+
+.carousel-caption {
+    bottom: 27%;
+    z-index: 2;
+}
+
+.carousel-caption h1 {
+    font-size: 46px;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.carousel-caption p {
+    font-size: 19px;
+    color: #ffffff;
+}
+
+.carousel-caption .btn {
+    margin-top: 10px;
+}
+
+
+/* 4. TÍTULOS E SUBTÍTULOS */
+
+.subtitulo {
+    display: inline-block;
+    color: #a17c3c;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.introducao h2,
+.deuses h2,
+.submundo h2,
+.turismo h2,
+.percy h2 {
+    font-size: 36px;
+    color: #142b50;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.introducao p,
+.turismo p,
+.submundo p,
+.percy p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+
+/* 5. INTRODUÇÃO À MITOLOGIA */
+
+.introducao {
+    background-color: #e5efff;
+    padding: 80px 20px;
+}
+
+.introducao img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.introducao .btn {
+    margin-top: 10px;
+}
+
+
+/* 6. SEÇÃO DOS 12 OLIMPIANOS */
+
+.deuses {
+    background-color: #f4f6fa;
+    padding: 80px 20px;
+}
+
+.deuses h2 {
+    margin-bottom: 15px;
+}
+
+.deuses .container > .text-center p {
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+
+/* 7. CARDS DOS DEUSES */
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.17);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.card-title {
+    font-size: 25px;
+    font-weight: bold;
+    color: #17345e;
+    margin-bottom: 12px;
+}
+
+.card-text {
+    line-height: 1.7;
+    font-size: 15px;
+    color: #44546a;
+}
+
+.card .badge {
+    padding: 8px 12px;
+    font-size: 11px;
+    letter-spacing: 0.4px;
+    font-weight: normal;
+}
+
+
+/* 8. HADES E PERSEFONE */
+
+.submundo {
+    background-color: #dce6f5;
+    padding: 100px 500px;
+}
+
+.submundo .card {
+    background-color: #ffffff;
+}
+
+.submundo .card-title {
+    color: #203b63;
+}
+
+.submundo .badge {
+    background-color: #26354b !important;
+}
+
+
+/* 9. PONTOS TURÍSTICOS DA GRÉCIA */
+
+.turismo {
+    background-color: #e5efff;
+    padding: 80px 20px;
+}
+
+.turismo h2 {
+    margin-bottom: 15px;
+}
+
+.turismo .text-center > p {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.turismo .card {
+    background-color: #ffffff;
+}
+
+.turismo .card-img-top {
+    height: 230px;
+    object-fit: cover;
+}
+
+
+/* 10. PERCY JACKSON */
+
+.percy {
+    background-color: #f4f6fa;
+    padding: 80px 20px;
+}
+
+.percy h2 {
+    margin-bottom: 15px;
+}
+
+.percy h3 {
+    color: #17345e;
+    font-weight: bold;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.percy-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+.percy .card {
+    background-color: #ffffff;
+}
+
+.percy .card-img-top {
+    height: 400px;
+    object-fit: cover;
+}
+
+
+/* 11. ADAPTAÇÃO DE PERCY JACKSON */
+
+.adaptacao {
+    background-color: #dceaff;
+    padding: 35px !important;
+    border-radius: 12px;
+}
+
+.adaptacao h3 {
+    color: #142b50;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.adaptacao p {
+    max-width: 850px;
+    margin: 0 auto 20px;
+    line-height: 1.8;
+}
+
+.adaptacao .btn {
+    margin: 5px;
+}
+
+
+/* 12. SEÇÃO DE CURIOSIDADE */
+
+.curiosidade {
+    background-color: #203b63;
+    color: #ffffff;
+    padding: 65px 20px;
+}
+
+.curiosidade h2 {
+    font-size: 35px;
+    color: #d8e9ff;
+    margin-bottom: 20px;
+}
+
+.curiosidade p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+
+/* 13. BOTÕES */
+
+.btn {
+    border-radius: 25px;
+    padding: 10px 22px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+
+/* 14. RODAPÉ */
+
+.footer {
+    background-color: #101d36;
+    color: #ffffff;
+    padding: 45px 15px;
+}
+
+.footer h4 {
+    color: #b9d8ff;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.footer p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.footer hr {
+    border-color: #b9d8ff;
+    margin: 25px 0;
+    opacity: 0.5;
+}
+
+
+/* 15. RESPONSIVIDADE - TABLETS */
+
+@media (max-width: 991px) {
+
+    .navbar-collapse {
+        padding-top: 15px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .carousel-item img {
+        height: 500px;
+    }
+
+    .carousel-caption {
+        bottom: 22%;
+    }
+
+    .carousel-caption h1 {
+        font-size: 35px;
+    }
+
+}
+
+
+/* 16. RESPONSIVIDADE - CELULARES */
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+
+    .navbar-brand {
+        font-size: 17px;
+    }
+
+
+    /* Carrossel */
+
+    .carousel-item img {
+        height: 430px;
+    }
+
+    .carousel-caption {
+        bottom: 18%;
+    }
+
+    .carousel-caption h1 {
+        font-size: 27px;
+    }
+
+    .carousel-caption p {
+        font-size: 14px;
+    }
+
+
+    /* Títulos */
+
+    .introducao h2,
+    .deuses h2,
+    .submundo h2,
+    .turismo h2,
+    .percy h2 {
+        font-size: 28px;
+    }
+
+
+    /* Cards */
+
+    .card-img-top {
+        height: 210px;
+    }
+
+    .card-title {
+        font-size: 23px;
+    }
+
+    .card-text {
+        font-size: 14px;
+    }
+
+
+    /* Percy Jackson */
+
+    .percy h3 {
+        font-size: 23px;
+    }
+
+    .percy-img {
+        height: 280px;
+    }
+
+
+    /* Curiosidade */
+
+    .curiosidade h2 {
+        font-size: 29px;
+    }
+
+
+    /* Adaptação */
+
+    .adaptacao {
+        padding: 20px !important;
+    }
+
+}
+
+
+/* 17. RESPONSIVIDADE - CELULARES PEQUENOS */
+
+@media (max-width: 480px) {
+
+    .carousel-item img {
+        height: 350px;
+    }
+
+    .carousel-caption {
+        bottom: 15%;
+    }
+
+    .carousel-caption h1 {
+        font-size: 23px;
+    }
+
+    .carousel-caption p {
+        font-size: 12px;
+    }
+
+    .subtitulo {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .introducao,
+    .deuses,
+    .submundo,
+    .turismo,
+    .percy {
+        padding: 55px 15px;
+    }
+
+    .card-body {
+        padding: 20px;
+    }
+
+    .percy-img {
+        height: 230px;
+    }
+
+    .footer {
+        padding: 35px 15px;
+    }
+
+}
